@@ -1,5 +1,8 @@
 # Livepeer JavaScript Library
 
+> [!WARNING]
+> **Deprecated.** This SDK was built for Livepeer Studio, which has closed. See the [transition post](https://livepeer.org/blog/frameworks-livepeer-studio-transition).
+
 [![Version](https://img.shields.io/npm/v/livepeer.svg)](https://www.npmjs.org/package/livepeer)
 [![Downloads](https://img.shields.io/npm/dm/livepeer.svg)](https://www.npmjs.com/package/livepeer)
 [![Try on RunKit](https://badge.runkitcdn.com/livepeer.svg)](https://runkit.com/npm/livepeer)
